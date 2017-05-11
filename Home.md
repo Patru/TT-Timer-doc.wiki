@@ -6,6 +6,7 @@ The app is currently localised for the following languages:
 * English
 * German
 * French
+
 further localisations are planned for
 * (simplified) Chinese
 * Korean
